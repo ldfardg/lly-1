@@ -1,0 +1,11 @@
+Date,Region,Product,Sales,Price
+2023-01-01,North,Apple,1000,1.5
+2023-01-02,North,Banana,800,0.8
+2023-01-03,South,Apple,1200,1.5
+2023-01-04,South,Banana,1000,0.8
+2023-01-05,East,Orange,600,2.0
+2023-01-06,West,Apple,900,1.5
+2023-01-07,West,Banana,700,0.8
+2023-01-08,North,Orange,500,2.0
+2023-01-09,South,Orange,400,2.0
+2023-01-10,East,Apple,850,1.5
